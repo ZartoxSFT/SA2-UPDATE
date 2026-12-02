@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "version": "2026.12.02-2139",
+ "published": "2026-12-02 21:39:24",
+ "notes": "Fixed a crash when another player's skin was loaded while it was still downloading. Spectator: L/R (or left/right) now reliably switches the player watched. New game option: shared checkpoints (on by default). Skins without their own far-away models stay visible at every distance. The host sees each joining player's version.",
+ "files": {
+  "launcher": {
+   "path": "launcher/launcher.zip",
+   "sha256": "37ba7711a8cd2a58339d8b755beea43a53065875b1ee4bc913d24fd7ee317b7c",
+   "size": 8935223,
+   "jar_sha256": "84378292e85a9691188406ffe659abf3c960aaf66d418fc2ae2c2006526e0f28"
+  }
+ }
+}
