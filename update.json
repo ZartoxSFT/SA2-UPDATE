@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "version": "2026.12.05-1543",
+ "published": "2026-12-05 15:43:18",
+ "notes": "Y joins the game leader's stage first. The Final Hazard shows the other players as Super Sonic and Super Shadow.",
+ "files": {
+  "launcher": {
+   "path": "launcher/launcher.zip",
+   "sha256": "de56cb58697d98f9f5b8656af9477e8d3618a8fa3f4e2262493f36cc2b9a55c4",
+   "size": 8936819,
+   "jar_sha256": "c82490a6e311bca25d14ed0d44b4638a8ddf72a1145d15fb25a0ce5d255808e4"
+  }
+ }
+}
