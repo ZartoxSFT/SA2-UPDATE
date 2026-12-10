@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "version": "2026.12.10-2336",
+ "published": "2026-12-10 23:36:35",
+ "notes": "Six languages, the game no longer hangs when started from the launcher, Render Fix skins fixed, and UPDATE says when another launcher window blocks it",
+ "files": {
+  "launcher": {
+   "path": "launcher/launcher.zip",
+   "sha256": "6ec957f228c325e7ec0f8011836043aa59afe25f4cf26d0ab8fb3c3f83c8c556",
+   "size": 9074314,
+   "jar_sha256": "fc561f9bf09f2c8ce0aab1eaf01b9217d259b73b64b7e6e2b5d07421db1c632f"
+  }
+ }
+}
