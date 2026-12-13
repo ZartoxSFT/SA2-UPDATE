@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "version": "2026.12.13-2203",
+ "published": "2026-12-13 22:03:11",
+ "notes": "Joining by code: a refusal from the relay or an unreachable server is now said as such (no more 'no open game'), and written to launcher-errors.log. 'Cloudflare relay' renamed 'Online relay'.",
+ "files": {
+  "launcher": {
+   "path": "launcher/launcher.zip",
+   "sha256": "8bbabadbf5c30fc27f04eb0e789f1aed6ca48afad1a892a1bc99a291f19a5a37",
+   "size": 9089516,
+   "jar_sha256": "7f4452c1d570b8ba761f43e193cb3cbcadaf2b9073dd20a3916e3d83caa9e39d"
+  }
+ }
+}
