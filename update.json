@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "version": "2026.12.17-1401",
+ "published": "2026-12-17 14:01:46",
+ "notes": "Chat: from another PC the launcher's chat needs the game's code; a kicked player can't write; launcher lines marked. / Chat : code de la partie exige pour le chat du launcher, joueur exclu bloque, lignes du launcher marquees.",
+ "files": {
+  "launcher": {
+   "path": "launcher/launcher.zip",
+   "sha256": "c66f2222636a0dff006ae0be75fb1ab8a33175762aa28d26cfc9baaaa09f8776",
+   "size": 9129854,
+   "jar_sha256": "32c277ff6f160bacc8770da7c0932cfde98cbe0f4e09895772d170aa9a30bc9d"
+  }
+ }
+}
