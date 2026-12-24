@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "version": "2026.12.24-2247",
+ "published": "2026-12-24 22:48:02",
+ "notes": "v1.5: SA2 Online is now Rival Spin. New: chat (T in game). Now free: shared enemies and boxes, bosses, story, stages ending together. Everyone must update.",
+ "files": {
+  "launcher": {
+   "path": "launcher/launcher.zip",
+   "sha256": "e6747d1211d167e98b1587e283de937b42217cb50c2939eb362f54edd68a9e25",
+   "size": 9149449,
+   "jar_sha256": "2ac11e504f79839a91f9e5da67f64de6eaea8f703aebf88afad89eff13be6390"
+  }
+ }
+}
