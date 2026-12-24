@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "version": "2026.12.24-2256",
+ "published": "2026-12-24 22:56:29",
+ "notes": "v1.5 Patreon: PvP, off unless the host ticks it (hits cost rings, never a life). New, tell us what goes wrong.",
+ "files": {
+  "launcher": {
+   "path": "launcher/launcher.zip",
+   "sha256": "f37560e7404e95f11b5f2f476487bc698c69d6e0316888adb0171aaf7f1d689f",
+   "size": 9153968,
+   "jar_sha256": "02a6c2ceb9f725c398da8ea4e92daef5ea2f5610ab65645bf4b7f1e04e0cfaf1"
+  }
+ }
+}
