@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "version": "2026.12.30-1714",
+ "published": "2026-12-30 17:16:55",
+ "notes": "Music no longer goes silent (speed shoes, invincibility, next song); the board under the other players in City Escape; public games hosted without open ports now show in the list; the UPDATE button turns yellow when a version is waiting; stronger kick",
+ "files": {
+  "launcher": {
+   "path": "launcher/launcher.zip",
+   "sha256": "73e2d6cdbadeffffaa9997f9a876aa3b8a3e72500dc7a894413e4961e1a041d9",
+   "size": 9185340,
+   "jar_sha256": "660e23650d2e70e4e39c806bb7ae113890348886fc90080d20871d8386e606c6"
+  }
+ }
+}
